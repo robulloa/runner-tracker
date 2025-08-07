@@ -1,0 +1,11 @@
+flask
+flask-login
+flask-wtf
+sqlalchemy
+psycopg2-binary
+pandas
+pillow
+imgkit
+werkzeug
+python-dotenv
+flask_sqlalchemy
